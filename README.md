@@ -1,2 +1,4 @@
-# mood-moment-project
-mood-moment
+# Mood Moment
+사진과 사용자 확인 감정 기록을 분석하는 웹앱. Vercel에서 Framework Other로 배포하고 GEMINI_API_KEY 환경변수를 설정한다. GEMINI_MODEL은 선택 사항. 키는 공개하지 않는다. 사진 분석은 동의가 필요하며 리포트는 감정·점수·유형·날짜를 서버로 전송한다. 사진과 기록은 브라우저에 저장된다. documents는 프로젝트 자체 작성 기준이며 심리학 검증 자료가 아니다. data/sample.csv는 가상 검증 자료. 목표 예시: 사진 분위기에 맞는 감정 추천, 사진의 색감 중심 문구 추천. 조 번호와 배포 URL은 제출 전 기입. 실제 Gemini 호출과 배포 검증은 별도 필요.
+
+수정판: Gemini 실패 시 통계와 차트는 독립 실행되며 로그에 대체 경로를 표시합니다. GEMINI_API_KEY 설정 후 실제 AI 호출을 검증하세요.
